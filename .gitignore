@@ -1,0 +1,7 @@
+"venvS/
+__pycache__/
+mlruns/
+*.pyc
+.env
+.vscode/
+.DS_Store" | Out-File .gitignore -Encoding UTF8
